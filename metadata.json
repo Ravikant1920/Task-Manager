@@ -1,0 +1,5 @@
+{
+  "name": "Task Manager",
+  "description": "A modern and intelligent task manager application that helps you organize your work. It uses AI to suggest sub-tasks, breaking down complex items into actionable steps.",
+  "requestFramePermissions": []
+}
